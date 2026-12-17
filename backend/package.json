@@ -1,0 +1,35 @@
+{
+  "name": "lacafe-equipo3-backend",
+  "version": "1.1.0",
+  "description": "La Café - Equipo 3: productos, menú y pedidos en mostrador (API)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seed.js",
+    "dev:memoria": "node scripts/dev-memoria.js",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "keywords": [],
+  "author": "Equipo 3: Román Zaragoza Ramírez y Javier Emmanuel Contreras Guzmán",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.12.2",
+    "socket.io": "^4.8.4",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "nodemon": "^3.1.14",
+    "socket.io-client": "^4.8.1",
+    "supertest": "^7.1.0"
+  }
+}

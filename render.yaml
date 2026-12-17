@@ -1,0 +1,22 @@
+# Blueprint de Render para la API del Equipo 3 (opcional: también se puede crear a mano).
+# Las variables con sync: false se escriben en el dashboard de Render, nunca aquí.
+services:
+  - type: web
+    name: lacafe-equipo3-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/salud
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: AUTH_MOCK
+        value: "false"
+      - key: CORS_ORIGIN
+        value: "*"
